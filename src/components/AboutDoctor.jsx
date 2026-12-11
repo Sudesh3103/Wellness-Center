@@ -13,8 +13,8 @@ export default function AboutDoctor() {
           <Pic name="doctor.jpg" emoji="👨‍⚕️" tone="blue" className="doc-pic" alt="Dr. Amar Patil" />
           <div>
             <h2>Meet Our Doctor</h2>
-            <h3>Dr. Amar Patil</h3>
-            <span className="chip">B.A.M.S. (Ayurveda)</span>
+            <h3> Amar Patil</h3>
+            {/* <span className="chip">B.A.M.S. (Ayurveda)</span> */}
             <p className="role">Ayurvedic Consultant & Lifestyle Wellness Expert</p>
             <span className="chip exp"><Award size={20} /> 13+ Years of Experience</span>
             <h4>Specializes In:</h4>
